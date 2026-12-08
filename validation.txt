@@ -1,0 +1,15 @@
+Scilab 2027.0.0 Windows
+31/31 Xcos simulations: xcos_simulate status TRUE.
+All CSV: 3000 finite samples, t=0..29.99, sample interval 0.01 s.
+Independent check of all five signals in representative cases:
+parallel_initial_A: independent RK4 max difference 2.28e-05
+parallel_K_double: independent RK4 max difference 2.91e-05
+parallel_T_double: independent RK4 max difference 4.17e-05
+constant_initial_A: independent RK4 max difference 3.03e-05
+constant_K_double: independent RK4 max difference 3.18e-05
+constant_T_double: independent RK4 max difference 3.25e-05
+dynamic_initial_A: independent RK4 max difference 2.21e-05
+dynamic_K_double: independent RK4 max difference 2.73e-05
+dynamic_T_double: independent RK4 max difference 4.41e-05
+START.sce: successfully opened all three diagrams after relocation to another folder.
+DOCX: rendered to 27 pages; all pages visually reviewed.
